@@ -44,7 +44,9 @@ export default function HomeScreen() {
           <Pressable style={styles.card}>
             <ImageBackground source={require('../assets/images/chestandtriceps.png')} style={styles.cardImage} imageStyle={styles.cardImageStyle}>
               <View style={styles.cardOverlay} />
-              <Text style={styles.cardTitle}>Chest & Triceps</Text>
+              <Text style={styles.cardTitle}>
+                Chest & Triceps
+              </Text>
             </ImageBackground>
           </Pressable>
 
@@ -89,16 +91,16 @@ const styles = StyleSheet.create({
     paddingHorizontal: 16,
   },
   kicker: {
-    color: '#B7B7B7',
-    fontSize: 24,
-    fontWeight: '700',
+    color: '#ffffff',
+    fontSize: 15,
+    fontWeight: '800',
     letterSpacing: 1.2,
   },
   title: {
     marginTop: 4,
     color: '#B6FF55',
-    fontSize: 26,
-    fontWeight: '800',
+    fontSize: 17,
+    fontWeight: '700',
     letterSpacing: 0.4,
   },
   grid: {
@@ -109,7 +111,7 @@ const styles = StyleSheet.create({
   },
   card: {
     width: '48%',
-    aspectRatio: 0.95,
+    aspectRatio: 1.15,
     borderRadius: 28,
     overflow: 'hidden',
     backgroundColor: '#111',
@@ -131,12 +133,13 @@ const styles = StyleSheet.create({
   },
   cardTitle: {
     color: '#FFF',
-    fontSize: 18,
-    fontWeight: '700',
-    paddingHorizontal: 12,
+    fontSize: 16,
+    fontWeight: '600',
+    paddingHorizontal: 20,
     paddingBottom: 14,
     textShadowColor: 'rgba(0,0,0,0.45)',
     textShadowOffset: { width: 0, height: 1 },
     textShadowRadius: 4,
+    alignSelf: 'center'
   },
 });
