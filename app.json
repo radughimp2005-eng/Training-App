@@ -1,12 +1,11 @@
 {
   "expo": {
-    "name": "Training-App",
+    "name": "Be the best version of yourself",
     "slug": "Training-App",
     "version": "1.0.0",
-    "orientation": "portrait",
-    "icon": "./src/assets/images/homebackground.png",
-    "scheme": "trainingapp",
-    "userInterfaceStyle": "automatic",
+    "splash": {
+      "backgroundColor": "#000000"
+    },
     "ios": {
       "icon": "./src/assets/images/homebackground.png",
       "supportsTablet": true,
@@ -27,6 +26,12 @@
     },
     "plugins": [
       "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#000000"
+        }
+      ],
       "expo-font"
     ],
     "experiments": {
